@@ -1,6 +1,6 @@
 # Hello there! I'm NoCh-Git!
 
-> “Computational scientist with acceptable social skills! Mother! Reader of sci-fi and fantasies and watcher of all episodes of Naruto with no skips.”
+> Computational scientist with acceptable social skills! Mother, reader of sci-fi and fantasy, and watcher of every single episode of Naruto (no skips!). Lived in four countries so far and somehow managed to learn only three languages.
 
 ---
 
