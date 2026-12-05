@@ -1,13 +1,12 @@
 # Hello there! I'm NoCh-Git!
 
-> “Computational scientist! occasionally mistaken for an engineer.”
+> “Computational scientist with acceptable social skills! Mother! Reader of sci-fi and fantasies and watcher of all episodes of Naruto with no skips.”
 
 ---
 
 ### What I Do
 I build models, tools, and ideas that live somewhere between **data science** and **optimization**.  
-Sometimes that means writing Python tools for simulating societal or biological or engineering systems, sometimes teaching at universities,  
-and sometimes just experimenting with things I have no clue about (yet).
+I also enjoy teaching and have had the chance to teach everyone from primary school pupils to BSc and MSc students, passing through middle and high school along the way. The only levels I've missed are kindergarten and PhD! Give me a shout if you need me there! 😉
 
 ---
 
